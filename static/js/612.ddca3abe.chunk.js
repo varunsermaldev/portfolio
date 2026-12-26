@@ -1,0 +1,2 @@
+"use strict";(self.webpackChunkreact_component_portfolio=self.webpackChunkreact_component_portfolio||[]).push([[612],{612:(e,t,i)=>{i.r(t),i.d(t,{default:()=>o});var n=i(43),c=i(579);const o=()=>((0,n.useEffect)(()=>{window.location.replace("/campfire/index.html")},[]),(0,c.jsx)("div",{style:{minHeight:"70vh",display:"flex",alignItems:"center",justifyContent:"center",background:"#090e16",color:"#f4ece1",fontSize:"1rem",letterSpacing:"0.02em"},children:"Lighting the riverside campfire\u2026"}))}}]);
+//# sourceMappingURL=612.ddca3abe.chunk.js.map
