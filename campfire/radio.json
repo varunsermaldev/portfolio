@@ -1,0 +1,93 @@
+{
+  "version": 1,
+  "description": "External Camp Radio station catalog. Edit this JSON directly (e.g. /campfire/radio.json in the portfolio repo) to add, remove, reorder, or update stations without rebuilding the web app or APKs. Supports direct HTTPS audio URLs as well as https://www.radioclub.es/embed/<slug> links.",
+  "stations": [
+    {
+      "id": "90s-hits",
+      "name": "90s Hits",
+      "url": "https://server.mixify.in/listen/listen/radio.mp3",
+      "frequencyMhz": 88.5,
+      "genre": "90s Bollywood"
+    },
+    {
+      "id": "retro-bollywood",
+      "name": "Retro Bollywood",
+      "url": "https://stream.zeno.fm/g372rxef798uv",
+      "frequencyMhz": 90.4,
+      "genre": "Classic Hindi"
+    },
+    {
+      "id": "desi-bollywood",
+      "name": "Desi Bollywood",
+      "url": "https://cast2.asurahosting.com/proxy/hindi/stream",
+      "frequencyMhz": 92.1,
+      "genre": "Bollywood Mix"
+    },
+    {
+      "id": "bol-punjabi",
+      "name": "Bol Punjabi",
+      "url": "https://bolpunjabi-ekamsoftware.radioca.st/stream",
+      "frequencyMhz": 93.8,
+      "genre": "Punjabi Hits"
+    },
+    {
+      "id": "english-hits",
+      "name": "English Hits",
+      "url": "https://server.mixify.in/listen/english/radio.mp3",
+      "frequencyMhz": 95.6,
+      "genre": "Pop & Classics"
+    },
+    {
+      "id": "hindi-hits",
+      "name": "Hindi Hits",
+      "url": "https://server.mixify.in/listen/new_hits/radio.mp3",
+      "frequencyMhz": 97.4,
+      "genre": "Latest Bollywood"
+    },
+    {
+      "id": "punjabi-live",
+      "name": "Punjabi Live",
+      "url": "https://stream.zeno.fm/4pd041xv1a0uv",
+      "embedUrl": "https://www.radioclub.es/embed/radio-risham-punjabi",
+      "fallbackUrl": "https://www.radioclub.es/api/stream.php?slug=radio-risham-punjabi",
+      "frequencyMhz": 99.2,
+      "genre": "Punjabi Live"
+    },
+    {
+      "id": "rafi",
+      "name": "Rafi",
+      "url": "https://stream.zeno.fm/0zkr7x8ztm0uv",
+      "embedUrl": "https://www.radioclub.es/embed/hits-of-mohammed-rafi",
+      "fallbackUrl": "https://www.radioclub.es/api/stream.php?slug=hits-of-mohammed-rafi",
+      "frequencyMhz": 101.1,
+      "genre": "Mohammed Rafi Hits"
+    },
+    {
+      "id": "arijit",
+      "name": "Arijit",
+      "url": "https://drive.uber.radio/uber/bollywoodaruitsingh/icecast.audio",
+      "embedUrl": "https://www.radioclub.es/embed/arijitsingh",
+      "fallbackUrl": "https://www.radioclub.es/api/stream.php?slug=arijitsingh",
+      "frequencyMhz": 103.0,
+      "genre": "Arijit Singh"
+    },
+    {
+      "id": "lata-mangeshkar",
+      "name": "Lata Mangeshkar",
+      "url": "https://stream.zeno.fm/g95zm67prfhvv",
+      "embedUrl": "https://www.radioclub.es/embed/hits-of-lata-mangeshkar",
+      "fallbackUrl": "https://www.radioclub.es/api/stream.php?slug=hits-of-lata-mangeshkar",
+      "frequencyMhz": 105.2,
+      "genre": "Evergreen Melodies"
+    },
+    {
+      "id": "kishore-kumar",
+      "name": "Kishore Kumar",
+      "url": "https://stream.zeno.fm/0ghtfp8ztm0uv",
+      "embedUrl": "https://www.radioclub.es/embed/kishorekumarradio",
+      "fallbackUrl": "https://www.radioclub.es/api/stream.php?slug=kishorekumarradio",
+      "frequencyMhz": 107.1,
+      "genre": "Golden Era"
+    }
+  ]
+}
